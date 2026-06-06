@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AirScroll</string>
+    <string name="accessibility_service_label">AirScroll Gesture Control</string>
+    <string name="accessibility_service_description">Allows AirScroll to scroll feeds and tap the like button on your behalf when you make hand gestures in the air. No content is collected or sent anywhere.</string>
+
+    <!-- Notification channel -->
+    <string name="notification_channel_name">AirScroll Detection</string>
+    <string name="notification_channel_desc">Shows that hands-free gesture detection is running.</string>
+    <string name="notification_title">AirScroll is active</string>
+    <string name="notification_pause">Pause</string>
+    <string name="notification_resume">Resume</string>
+    <string name="notification_stop">Stop</string>
+</resources>

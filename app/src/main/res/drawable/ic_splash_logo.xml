@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Upward-swipe / air-scroll mark -->
+    <path
+        android:fillColor="#8B6CFF"
+        android:pathData="M60,18 L78,46 L66,46 L66,72 L54,72 L54,46 L42,46 Z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M38,84 L82,84 L82,94 L38,94 Z" />
+    <path
+        android:fillColor="#FF5C8A"
+        android:pathData="M30,100 L90,100 L90,108 L30,108 Z" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme: dark window background so there is no white flash
+         before Compose draws the premium black/gold UI. -->
+    <style name="Theme.AirScroll" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/airscroll_bg</item>
+        <item name="android:statusBarColor">@color/airscroll_bg</item>
+        <item name="android:navigationBarColor">@color/airscroll_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Splash screen theme (androidx.core:core-splashscreen) -->
+    <style name="Theme.AirScroll.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/airscroll_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.AirScroll</item>
+    </style>
+
+</resources>
